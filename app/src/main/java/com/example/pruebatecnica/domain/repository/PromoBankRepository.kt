@@ -1,7 +1,7 @@
 package com.example.pruebatecnica.domain.repository
 
-import com.example.pruebatecnica.domain.model.PromoBank
+import com.example.pruebatecnica.data.model.PromoBankDto
 
 interface PromoBankRepository {
-    fun getPromoBankData(): List<PromoBank>
+    suspend fun getPromoBankData(): List<PromoBankDto>
 }

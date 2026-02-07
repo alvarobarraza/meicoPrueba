@@ -1,7 +1,7 @@
 package com.example.pruebatecnica.domain.repository
 
-import com.example.pruebatecnica.domain.model.CoreBank
+import com.example.pruebatecnica.data.model.CoreBankDto
 
 interface CoreBankRepository {
-    fun getCoreBankData(): CoreBank
+    suspend fun getCoreBankData(): CoreBankDto
 }
